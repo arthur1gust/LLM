@@ -1,0 +1,490 @@
+{
+  "records": [
+    {
+      "example": 1,
+      "input": "Не могу войти в личный кабинет: после ввода пароля появляется ошибка. Как восстановить доступ?",
+      "expected_category": "support",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "Не могу войти в личный кабинет",
+              "После ввода пароля появляется ошибка"
+            ],
+            "goal": "Восстановить доступ к личному кабинету",
+            "constraints": []
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "support",
+            "intent": "Помощь при восстановлении доступа к личному кабинету",
+            "sentiment": "negative"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "Пользователь не может войти в кабинет, после пароля ошибка, хочет восстановить доступ.",
+            "key_points": [
+              "Пользователь не может войти в кабинет",
+              "После пароля появляется ошибка",
+              "Желание восстановить доступ"
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": true,
+          "result": {
+            "final_answer": "Проверьте подключение к сети и обновите страницу. Убедитесь, что пароль введён корректно и не активна защита от ботов (капча). Если ошибка повторяется, нажмите «Забыли пароль» и следуйте инструкциям. При неудаче обратитесь в службу поддержки."
+          }
+        },
+        {
+          "stage": "self_check",
+          "ok": true,
+          "result": {
+            "no_contradictions": true,
+            "important_details_preserved": true,
+            "constraints_respected": true,
+            "no_unsupported_claims": true,
+            "issues": []
+          },
+          "accepted": true
+        }
+      ],
+      "result": {
+        "summary": "Пользователь не может войти в кабинет, после пароля ошибка, хочет восстановить доступ.",
+        "category": "support",
+        "intent": "Помощь при восстановлении доступа к личному кабинету",
+        "sentiment": "negative",
+        "key_points": [
+          "Пользователь не может войти в кабинет",
+          "После пароля появляется ошибка",
+          "Желание восстановить доступ"
+        ],
+        "final_answer": "Проверьте подключение к сети и обновите страницу. Убедитесь, что пароль введён корректно и не активна защита от ботов (капча). Если ошибка повторяется, нажмите «Забыли пароль» и следуйте инструкциям. При неудаче обратитесь в службу поддержки."
+      },
+      "self_check": {
+        "no_contradictions": true,
+        "important_details_preserved": true,
+        "constraints_respected": true,
+        "no_unsupported_claims": true,
+        "issues": [],
+        "passed": true
+      },
+      "ok": true,
+      "route": "support",
+      "category_match": true
+    },
+    {
+      "example": 2,
+      "input": "Предлагаю добавить экспорт отчётов в CSV и фильтр по дате. Так будет удобнее анализировать данные.",
+      "expected_category": "feedback",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "Пользователь предлагает добавить экспорт отчётов в CSV",
+              "Пользователь предлагает добавить фильтр по дате"
+            ],
+            "goal": "Упростить анализ данных",
+            "constraints": []
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "feedback",
+            "intent": "Предлагаю добавить экспорт отчётов в CSV и фильтр по дате, чтобы упростить анализ данных.",
+            "sentiment": "positive"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "Пользователь предлагает экспортировать отчёты в CSV и добавить фильтр по дате, чтобы упростить анализ данных.",
+            "key_points": [
+              "Экспорт отчётов в CSV",
+              "Фильтр по дате",
+              "Упрощение анализа данных"
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": true,
+          "result": {
+            "final_answer": "Спасибо за ваш комментарий! Мы ценим идею добавить экспорт CSV и фильтр по дате для упрощения анализа. Ваше предложение будет передано команде разработки, и мы обсудим его реализацию в будущих обновлениях. Мы также будем следить за откликами пользователей и при необходимости уточнять функционал."
+          }
+        },
+        {
+          "stage": "self_check",
+          "ok": true,
+          "result": {
+            "no_contradictions": true,
+            "important_details_preserved": true,
+            "constraints_respected": true,
+            "no_unsupported_claims": true,
+            "issues": []
+          },
+          "accepted": true
+        }
+      ],
+      "result": {
+        "summary": "Пользователь предлагает экспортировать отчёты в CSV и добавить фильтр по дате, чтобы упростить анализ данных.",
+        "category": "feedback",
+        "intent": "Предлагаю добавить экспорт отчётов в CSV и фильтр по дате, чтобы упростить анализ данных.",
+        "sentiment": "positive",
+        "key_points": [
+          "Экспорт отчётов в CSV",
+          "Фильтр по дате",
+          "Упрощение анализа данных"
+        ],
+        "final_answer": "Спасибо за ваш комментарий! Мы ценим идею добавить экспорт CSV и фильтр по дате для упрощения анализа. Ваше предложение будет передано команде разработки, и мы обсудим его реализацию в будущих обновлениях. Мы также будем следить за откликами пользователей и при необходимости уточнять функционал."
+      },
+      "self_check": {
+        "no_contradictions": true,
+        "important_details_preserved": true,
+        "constraints_respected": true,
+        "no_unsupported_claims": true,
+        "issues": [],
+        "passed": true
+      },
+      "ok": true,
+      "route": "feedback",
+      "category_match": true
+    },
+    {
+      "example": 3,
+      "input": "Я крайне недоволен: заказ задержали на неделю, поддержка не отвечает. Прошу разобраться и решить проблему с доставкой.",
+      "expected_category": "complaint",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "заказ задержали на неделю",
+              "поддержка не отвечает",
+              "я крайне недоволен"
+            ],
+            "goal": "прошу разобраться и решить проблему с доставкой",
+            "constraints": []
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "complaint",
+            "intent": "прошу разобраться и решить проблему с доставкой",
+            "sentiment": "negative"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "Клиент выражает недовольство: заказ задержали на неделю, поддержка не отвечает, просит разобраться и решить доставку.",
+            "key_points": [
+              "заказ задержали на неделю",
+              "поддержка не отвечает",
+              "прошу разобраться и решить проблему с доставкой"
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": false,
+          "error": "API отклонил невалидный JSON модели"
+        }
+      ],
+      "ok": false,
+      "stage": "generate_final_answer",
+      "error": "API отклонил невалидный JSON модели",
+      "route": "complaint",
+      "category_match": true
+    },
+    {
+      "example": 4,
+      "input": "Хочу купить подписку для команды из пяти человек. Какие параметры тарифа стоит уточнить перед покупкой?",
+      "expected_category": "sales",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "пользователь хочет купить подписку",
+              "команда состоит из пяти человек",
+              "пользователь интересуется параметрами тарифа перед покупкой"
+            ],
+            "goal": "помочь пользователю уточнить параметры тарифа",
+            "constraints": []
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "sales",
+            "intent": "Хочу купить подписку для команды из пяти человек. Какие параметры тарифа стоит уточнить перед покупкой?",
+            "sentiment": "neutral"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "Пользователь хочет купить подписку для команды из пяти человек и уточнить параметры тарифа перед покупкой.",
+            "key_points": [
+              "Подписка для команды из 5 человек",
+              "Нужна информация о параметрах тарифа",
+              "Требуется уточнить условия перед покупкой"
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": true,
+          "result": {
+            "final_answer": "Для команды из 5 человек важно уточнить: количество лицензий, доступные функции, объем хранилища, уровень поддержки, сроки оплаты (мес/год), наличие бесплатного пробного периода и условия продления. Какие функции вам нужны и предпочитаете ли вы годовую подписку?"
+          }
+        },
+        {
+          "stage": "self_check",
+          "ok": true,
+          "result": {
+            "no_contradictions": true,
+            "important_details_preserved": true,
+            "constraints_respected": true,
+            "no_unsupported_claims": true,
+            "issues": []
+          },
+          "accepted": true
+        }
+      ],
+      "result": {
+        "summary": "Пользователь хочет купить подписку для команды из пяти человек и уточнить параметры тарифа перед покупкой.",
+        "category": "sales",
+        "intent": "Хочу купить подписку для команды из пяти человек. Какие параметры тарифа стоит уточнить перед покупкой?",
+        "sentiment": "neutral",
+        "key_points": [
+          "Подписка для команды из 5 человек",
+          "Нужна информация о параметрах тарифа",
+          "Требуется уточнить условия перед покупкой"
+        ],
+        "final_answer": "Для команды из 5 человек важно уточнить: количество лицензий, доступные функции, объем хранилища, уровень поддержки, сроки оплаты (мес/год), наличие бесплатного пробного периода и условия продления. Какие функции вам нужны и предпочитаете ли вы годовую подписку?"
+      },
+      "self_check": {
+        "no_contradictions": true,
+        "important_details_preserved": true,
+        "constraints_respected": true,
+        "no_unsupported_claims": true,
+        "issues": [],
+        "passed": true
+      },
+      "ok": true,
+      "route": "sales",
+      "category_match": true
+    },
+    {
+      "example": 5,
+      "input": "Объясни простыми словами, чем REST API отличается от Apache Kafka.",
+      "expected_category": "general_question",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "The user requests a simple explanation of the difference between REST API and Apache Kafka."
+            ],
+            "goal": "Explain the difference between REST API and Apache Kafka in simple terms.",
+            "constraints": []
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "general_question",
+            "intent": "Explain the difference between REST API and Apache Kafka in simple terms",
+            "sentiment": "neutral"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "REST API – синхронный запрос‑ответ, используется для работы с данными через HTTP. Kafka – асинхронная распределённая очередь сообщений, публикует/подписывает поток данных.",
+            "key_points": [
+              "REST API – синхронный, основан на HTTP, клиент отправляет запрос, сервер отвечает.",
+              "Kafka – распределённый брокер, публикует сообщения в топики, подписчики читают их асинхронно.",
+              "REST подходит для запрос‑ответ, Kafka – для потоковой обработки и масштабируемой интеграции."
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": true,
+          "result": {
+            "final_answer": "REST API – синхронный запрос‑ответ через HTTP: клиент делает запрос, сервер отвечает. Kafka – асинхронная распределённая очередь сообщений: публикует в топики, подписчики читают потоки. REST удобен для CRUD, Kafka – для масштабируемой стрим‑обработки и событий."
+          }
+        },
+        {
+          "stage": "self_check",
+          "ok": true,
+          "result": {
+            "no_contradictions": true,
+            "important_details_preserved": true,
+            "constraints_respected": true,
+            "no_unsupported_claims": true,
+            "issues": []
+          },
+          "accepted": true
+        }
+      ],
+      "result": {
+        "summary": "REST API – синхронный запрос‑ответ, используется для работы с данными через HTTP. Kafka – асинхронная распределённая очередь сообщений, публикует/подписывает поток данных.",
+        "category": "general_question",
+        "intent": "Explain the difference between REST API and Apache Kafka in simple terms",
+        "sentiment": "neutral",
+        "key_points": [
+          "REST API – синхронный, основан на HTTP, клиент отправляет запрос, сервер отвечает.",
+          "Kafka – распределённый брокер, публикует сообщения в топики, подписчики читают их асинхронно.",
+          "REST подходит для запрос‑ответ, Kafka – для потоковой обработки и масштабируемой интеграции."
+        ],
+        "final_answer": "REST API – синхронный запрос‑ответ через HTTP: клиент делает запрос, сервер отвечает. Kafka – асинхронная распределённая очередь сообщений: публикует в топики, подписчики читают потоки. REST удобен для CRUD, Kafka – для масштабируемой стрим‑обработки и событий."
+      },
+      "self_check": {
+        "no_contradictions": true,
+        "important_details_preserved": true,
+        "constraints_respected": true,
+        "no_unsupported_claims": true,
+        "issues": [],
+        "passed": true
+      },
+      "ok": true,
+      "route": "general_question",
+      "category_match": true
+    },
+    {
+      "example": 6,
+      "input": "Хочу изучать английский для технических интервью. Есть ровно 60 минут в день, главная проблема — разговорная речь. Как составить план?",
+      "expected_category": "general_question",
+      "trace": [
+        {
+          "stage": "extract_meaning",
+          "ok": true,
+          "result": {
+            "facts": [
+              "Хочу изучать английский для технических интервью.",
+              "Есть ровно 60 минут в день",
+              "главная проблема — разговорная речь."
+            ],
+            "goal": "Как составить план?",
+            "constraints": [
+              "Есть ровно 60 минут в день"
+            ]
+          }
+        },
+        {
+          "stage": "classify_request",
+          "ok": true,
+          "result": {
+            "category": "general_question",
+            "intent": "План изучения английского для технических интервью в 60 мин. с акцентом на разговорную речь.",
+            "sentiment": "neutral"
+          }
+        },
+        {
+          "stage": "build_structured_fields",
+          "ok": true,
+          "result": {
+            "summary": "60‑минутный план изучения английского, сосредоточенный на разговорной речи для успешных технических интервью.",
+            "key_points": [
+              "Изучать английский для технических интервью.",
+              "Доступно ровно 60 минут в день.",
+              "Главная проблема — разговорная речь."
+            ]
+          }
+        },
+        {
+          "stage": "generate_final_answer",
+          "ok": true,
+          "result": {
+            "final_answer": "Распределите 60 минут так: 10 мин – быстрое прослушивание интервью‑тренинга (подкаст/видео); 15 мин – активное повторение вопросов с коллегой или зеркалом (показываем ответы); 15 мин – чтение технической статьи и подведение резюме; 10 мин – закрепление лексики с flash‑cards; 10 мин – свободный диалог на тему задачи, фиксируя ошибки."
+          }
+        },
+        {
+          "stage": "self_check",
+          "ok": true,
+          "result": {
+            "no_contradictions": true,
+            "important_details_preserved": true,
+            "constraints_respected": true,
+            "no_unsupported_claims": true,
+            "issues": []
+          },
+          "accepted": true
+        }
+      ],
+      "result": {
+        "summary": "60‑минутный план изучения английского, сосредоточенный на разговорной речи для успешных технических интервью.",
+        "category": "general_question",
+        "intent": "План изучения английского для технических интервью в 60 мин. с акцентом на разговорную речь.",
+        "sentiment": "neutral",
+        "key_points": [
+          "Изучать английский для технических интервью.",
+          "Доступно ровно 60 минут в день.",
+          "Главная проблема — разговорная речь."
+        ],
+        "final_answer": "Распределите 60 минут так: 10 мин – быстрое прослушивание интервью‑тренинга (подкаст/видео); 15 мин – активное повторение вопросов с коллегой или зеркалом (показываем ответы); 15 мин – чтение технической статьи и подведение резюме; 10 мин – закрепление лексики с flash‑cards; 10 мин – свободный диалог на тему задачи, фиксируя ошибки."
+      },
+      "self_check": {
+        "no_contradictions": true,
+        "important_details_preserved": true,
+        "constraints_respected": true,
+        "no_unsupported_claims": true,
+        "issues": [],
+        "passed": true
+      },
+      "ok": true,
+      "route": "general_question",
+      "category_match": true
+    }
+  ],
+  "stats": {
+    "total": 6,
+    "completed_chain": 5,
+    "passed": 5,
+    "self_check_rejected": 0,
+    "validated_by_stage": {
+      "extract_meaning": 6,
+      "classify_request": 6,
+      "build_structured_fields": 6,
+      "generate_final_answer": 5,
+      "self_check": 5
+    },
+    "failed_by_stage": {
+      "generate_final_answer": 1
+    },
+    "classification_evaluation": {
+      "labeled": 6,
+      "evaluated": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    }
+  }
+}

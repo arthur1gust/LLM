@@ -1,7 +1,12 @@
 import json
 import unittest
 from pathlib import Path
-from pipeline import parse_response, process_batch, process_text, PipelineError
+from day03_pipeline import (
+    parse_response,
+    process_batch,
+    process_text,
+    PipelineError
+)
 from schemas import WireResponse
 
 VALID = {'summary':'Summary','category':'technical','sentiment':'neutral','key_points':['A','B','C'],'final_answer':'Answer'}
